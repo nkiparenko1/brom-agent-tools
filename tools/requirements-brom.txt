@@ -1,0 +1,4 @@
+# Brom Python client for working KA (IBServer_* in .dev.env).
+# Install: python -m pip install -r tools/requirements-brom.txt
+# Import: import brom  (package name on PyPI is pybrom)
+pybrom==1.1.11

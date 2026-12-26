@@ -1,0 +1,14 @@
+.dev.env
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.venv/
+brom-history/
+*.sqlite*
+*.db
+*.csv
+*.jsonl
+*.pem
+*.key
